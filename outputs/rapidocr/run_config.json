@@ -1,0 +1,18 @@
+{
+  "engine_version": "3.10.0",
+  "setup_seconds": 7.369582808000018,
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "checkpoint_dataset": "tunlnh/lab01-oprb-cpu-rapidocr-ckpt-v1",
+  "complete": true,
+  "schema": 1,
+  "model": "rapidocr",
+  "model_settings": "RapidOCR 3.10.0, PP-OCRv4 Mobile det, English rec, no cls, ONNX CPU",
+  "revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+  "split": "test",
+  "regions": {
+    "text": 6000,
+    "nontext": 3000
+  },
+  "normalizer": "NFKC+casefold+spaces",
+  "threads": 2
+}

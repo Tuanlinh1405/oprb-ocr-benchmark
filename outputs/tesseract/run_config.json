@@ -1,0 +1,18 @@
+{
+  "engine_version": "tesseract 5.3.4",
+  "setup_seconds": 0.20458366799999794,
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "checkpoint_dataset": "tunlnh/lab01-oprb-cpu-tesseract-ckpt-v1",
+  "complete": true,
+  "schema": 1,
+  "model": "tesseract",
+  "model_settings": "tessdata_fast 4.1.0 eng, OEM 1, PSM 3",
+  "revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+  "split": "test",
+  "regions": {
+    "text": 6000,
+    "nontext": 3000
+  },
+  "normalizer": "NFKC+casefold+spaces",
+  "threads": 2
+}

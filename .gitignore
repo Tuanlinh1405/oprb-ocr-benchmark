@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+/data/
+/weights/
+/cpu_ocr_*/
+/vlm_smolvlm-*/
+/qwen-reconstructed.csv
+/outputs/cases.json

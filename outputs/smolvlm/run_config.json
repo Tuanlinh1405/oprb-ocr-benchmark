@@ -1,0 +1,51 @@
+{
+  "runtime": {
+    "model_path": "/kaggle/input/lab01-smolvlm-500m-weights",
+    "cuda_version": "13.0",
+    "capability": [
+      12,
+      0
+    ],
+    "model_parameters": 507482304,
+    "processor_size": {
+      "height": null,
+      "width": null,
+      "longest_edge": 2048,
+      "shortest_edge": null,
+      "max_height": null,
+      "max_width": null,
+      "min_pixels": null,
+      "max_pixels": null
+    },
+    "processor_max_image_size": {
+      "longest_edge": 512
+    },
+    "processor_do_image_splitting": true,
+    "setup_seconds": 65.67769767599998
+  },
+  "checkpoint_file": "checkpoint.jsonl.gz",
+  "complete": true,
+  "schema": 1,
+  "model": "smolvlm-500m",
+  "checkpoint": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "model_revision": "467bdba534fd119c02b62158b2c89c2d9927c539",
+  "model_dataset": "tunlnh/lab01-smolvlm-500m-weights",
+  "dataset_revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+  "split": "test",
+  "mode": "full",
+  "regions": {
+    "text": 6000,
+    "nontext": 3000
+  },
+  "seed": 42,
+  "prompt": "Transcribe all readable text on this document page in natural reading order.\nPreserve numbers, punctuation, mathematical symbols, and headings where legible.\nSkip text that is fully obscured. Return only the transcription as plain text.",
+  "max_new_tokens": 2048,
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch_version": "2.11.0+cu130",
+  "transformers_version": "5.20.2",
+  "cpu_threads": 2,
+  "attention": "sdpa",
+  "normalizer": "NFKC+casefold+spaces"
+}

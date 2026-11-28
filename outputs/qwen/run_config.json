@@ -1,0 +1,37 @@
+{
+  "dataset": "kpurkayastha/OPRB",
+  "split": "test",
+  "categories": [
+    "text",
+    "nontext"
+  ],
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "precision": "torch.bfloat16; sdpa",
+  "num_parameters": 3754622976,
+  "batch_size": 16,
+  "no_finetuning": true,
+  "max_samples_per_category": null,
+  "random_seed": 42,
+  "max_image_pixels": 1003520,
+  "max_new_tokens": 2048,
+  "repetition_penalty": 1.05,
+  "no_repeat_ngram_size": 12,
+  "normalize_case": true,
+  "prompt": "Transcribe all text visible on this document page in natural reading order. Return only the transcription, without introductory text or explanations. Do not describe the page, and do not invent text that you cannot read.",
+  "metrics": {
+    "mean_cer": 0.4380378906646785,
+    "mean_wer": 0.5004753840945609,
+    "mean_token_precision": 0.8262786878447419,
+    "mean_token_recall": 0.6263792927443241,
+    "mean_token_f1": 0.6943393863700408,
+    "mean_latency_sec": 3.1418407118706675,
+    "n_success": 9000,
+    "n_errors": 0,
+    "n_possibly_truncated": 210
+  },
+  "metric_definition": "Macro means of per-image CER/WER and bag-of-words overlap",
+  "transformers_version": "5.20.2",
+  "torch_version": "2.11.0+cu130",
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39"
+}
