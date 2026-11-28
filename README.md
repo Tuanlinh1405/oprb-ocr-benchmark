@@ -1,6 +1,6 @@
 # OPRB OCR benchmark
 
-Reproducibility artifacts for *A comparison of two vision–language models and three OCR engines on OPRB*, by Bui Trong Tuan Linh (HCMUS). The benchmark covers 9,000 test pages from [OPRB](https://huggingface.co/datasets/kpurkayastha/OPRB) at revision `c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2`.
+Reproducibility artifacts for *Evaluating Lightweight Vision-Language and OCR Models on Occluded Document Images*, by Bui Trong Tuan Linh (HCMUS). The benchmark covers 9,000 test pages from [OPRB](https://huggingface.co/datasets/kpurkayastha/OPRB) at revision `c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2`.
 
 | System | Inference code | Recorded output and configuration |
 | --- | --- | --- |
